@@ -1,0 +1,20 @@
+# no models / binaries in this repo
+*.gguf
+*.gguf.*
+*.strata
+*.safetensors
+*.bin
+*.exe
+*.dll
+*.lib
+*.obj
+*.pdb
+eprof
+*.eprof
+
+# build / editor
+build*/
+out/
+.vs/
+.idea/
+*.log.tmp
