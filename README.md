@@ -3,6 +3,8 @@
 > **这是什么**：一套「怎么把 Mistral 5 Nano（NemoChonk-Nano-95B-A7B，Heretic IQ3_XXS GGUF）在这具 34 GB 显存＋32 GB 内存的 Windows 机上跑到 512K／716K／1M，并把质量门过掉」的复现件——配方、操作单、测试数据、坑，全在这里。
 >
 > 上一份库（`an94-code/nemochonk-iq3xxs-32g`）发的是**引擎**（C1/C2/C4 补丁＋0.2.36 rebase＋bench）；这一份是**复现**（端到端怎么达到这个效果）。
+>
+> **新配方（Strata v0.2.42＋P3-95B＋PR #10670，Abiray IQ3_XXS，peer-pool＋elastic KV，512K 定稿）** 见 [`an94-code/nemochonk-95b-512k-0242-repro`](https://github.com/an94-code/nemochonk-95b-512k-0242-repro)：512K pp 992.54／tg 41.30（TMAX 2048），640K 极限，1M 本机未试（留 4U 44G）。
 
 ## 硬件 / 软件
 
